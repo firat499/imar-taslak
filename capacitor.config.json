@@ -1,0 +1,6 @@
+{
+  "appId": "com.firatozek.imartaslak",
+  "appName": "İmar Taslak",
+  "webDir": "www",
+  "android": { "allowMixedContent": false }
+}
